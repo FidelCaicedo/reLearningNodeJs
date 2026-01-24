@@ -87,4 +87,12 @@ This project is driven by the desire to learn and reinforce backend development 
 - **Build a RESTful API**: Learn how to design and implement CRUD operations and handle HTTP requests/responses in a clean way.
 - **Integrate Databases**: Practice connecting Node.js applications to a database and performing data operations from an API.
 
+## Side Journey
+
+Also as part of this journey, I'm also doing leetcode challenge and doing another github side Project named ReLearningFastApiPython, so far I will upload here the name of the leetcode problems I have solved doing Javascript here and in the Python Project I will upload the other projects there.
+
+## Disclaimer
+
+This project has been done purely with Documentation, as a challenge to myself I have not used AI for anything here.
+
 Most importantly, I want to enjoy the journey and build confidence with each feature I add.
